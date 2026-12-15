@@ -1,0 +1,32 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Downloaded datasets
+dataset/
+*.csv
+*.xlsx
+
+# Generated machine learning models
+models/
+*.pkl
+*.joblib
+
+# VS Code
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

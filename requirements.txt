@@ -1,0 +1,19 @@
+# Data manipulation
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# Dataset downloading
+kagglehub
+
+# Model persistence
+joblib
+
+# Excel support
+openpyxl
